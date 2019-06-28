@@ -1,9 +1,6 @@
-Space for picture of development plan: 
+[Space for picture of development plan:] 
 
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
+### Development Todo:  
+- [ ] YY: basic version of json
+- [ ] YY: logging processing and data extraction
+- [ ] LYH: 
