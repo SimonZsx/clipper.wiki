@@ -8,7 +8,7 @@ __TODO__
 
 ## Program procedure
 
-__TODO__
+![Flow chart for the program procedures](https://raw.githubusercontent.com/SimonZsx/clipper/develop/launcher.png)
 
 ## Storing testing results
 
