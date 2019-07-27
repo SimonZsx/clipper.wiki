@@ -1,4 +1,4 @@
-## json format
+## The `json` file
 
 ### File name 
 in form of: appname.json
@@ -86,7 +86,9 @@ A flag to determine whether the launcher should re-build the images to be deploy
 
 ## Storing testing results
 
-After the above procedure is done, the performance will be analysed. The data will be printed and stored in the `/clipper/process_log/` directory, as a `*.log` file. The output is encoded with the ASCII standard. You may also specify the containers which you would like to see the output from when the procedure is about to finish and asking you enter the container names. You will expect to find them all in `/clipper/process_log/`
+After the above procedure is done, the performance will be analysed. The data will be printed and stored in the `/clipper/process_log/` directory, as a `*.log` file. The output is encoded with the ASCII standard. 
+
+You may also specify the containers which you would like to see the output from when the procedure is about to finish and asking you enter the container names. You will expect to find them all in `/clipper/process_log/`
 
 Note that in usual cases, the python scripts to stop the applications will be executed automatically after the log is retrieved, analysed and stored. If you want to bypass it, you may have to change the source code in `clipper/launcher.py`
 
