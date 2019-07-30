@@ -69,10 +69,10 @@ __*We recommend you that for each system, the four entries("ip", "port", "system
 #### `--appName` or `-n`
 Specifying the name; this should correspond to the name of the json files
 
-#### `--mode` or `-n`
+#### `--mode` or `-m`
 Specifying in which system the app is going to run. 
 
-**Note that the system (or to say, the mode) here should have a sub-entry in all the fields in the json file except for the `appName`, `num_containers` and `supportSwarm` ones**
+**Note that the system (or to say, the mode) here should have one sub-entry in each field in the json file except for the `appName`, `num_containers` and `supportSwarm` ones**
 
 #### `--network` or `--net`
 Specifying which network to run the APPs. It should be either `localhost` or `swarm`
